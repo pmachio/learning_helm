@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  nginx:
+  - apiVersion: v2
+    appVersion: 1.30.7
+    created: "2026-12-12T18:25:07.144592942+01:00"
+    description: A Helm chart for testing. Deploying Ningx to Kubernetes
+    digest: 29d3d6a83debb97556b5f5988f9fede18062437b1e2d01906e40a5d0f78c23bc
+    name: nginx
+    type: application
+    urls:
+    - nginx-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-12-12T18:25:07.142576428+01:00"
